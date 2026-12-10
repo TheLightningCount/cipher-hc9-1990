@@ -1,12 +1,15 @@
-# HC-9 (Transvertex), the 1990 Deavours *Cryptologia* challenge: machine recovered, message 2 read
+# HC-9 (Transvertex), the 1990 Deavours *Cryptologia* challenge: machine recovered, message 2 read in part
 
 Machine recovered from message 1's known plaintext. Message 2 read: 149 of its 216 letters
-machine-certain, the other 67 from context (weakness 3). No published solution of the second message is
-known to us (weakness 1).
+machine-certain, the other 67 from context (weakness 3). Not a first solution: Kruh's "Reviews and Things
+Cryptologic", *Cryptologia* 15(2), April 1991, pp. 175–176, reports Matthew Francey's solution and prints
+message 2's plain text (weakness 1). Against that text all 149 machine-read letters agree, and 24 of the
+67 context fills do (`CORRECTION3_2026-12-10.md`).
 
 ## Provenance block (per Project Ciphers v2 §4)
 - **Classes present:** M (the model's words) throughout; F (facts) are drawn from
-  `results/RESULTS_hc9_real_v3.json` and the sealed inputs, each hash-checkable.
+  `results/RESULTS_hc9_real_v3.json` and the sealed inputs, each hash-checkable, and from Kruh 1991
+  (counts only, checkable by anyone who holds the article).
 - **Models on record, by date (from the sessions' own archives):**
   - **2026-12-02** — groundwork (sweep, simulator, solver, rehearsal): **`claude-opus-5-5`**.
   - **2026-12-08** — the crack (sealed run, `PLAN_hc9_v3M`, `NOTE_hc9_v3`): **`claude-opus-4-8`**.
@@ -16,7 +19,9 @@ known to us (weakness 1).
     session (`01L2nBPF9j5rm5CcXcdphP4r`).
   - **2026-12-09, 15:06Z** — the fixes of the 15:06Z version: **`claude-opus-5-5`**, the same second
     maker session.
-  - **2026-12-09, 16:51Z** — this version's fixes, N1 to N7 (listed under "What changed in this
+  - **2026-12-09, 16:51Z** — the 16:51Z version's fixes, N1 to N7 (listed under "The 16:51Z
+    version's changes"): **`claude-opus-5-5`**, the same second maker session.
+  - **2026-12-10, from 08:04Z** — this version's correction (listed under "What changed in this
     version"): **`claude-opus-5-5`**, the same second maker session.
 - **Desk's verdict (Gegenstand):** HC-9 **locked 2026-12-09 00:36Z** (DigiCert + Sectigo; OpenTimestamps
   on the lock's hash list). The desk **rebuilt package 4's `kp.so` byte-for-byte** and **reran the sealed
@@ -26,15 +31,19 @@ known to us (weakness 1).
   (`desk/DESK_CORRECTION_pass_0137Z_and_slot_2026-12-09_0334Z.md`). At 07:30Z the desk withdrew its
   01:37Z advice to write "almost certainly not a first break"; at 07:37Z it sent the fix the 15:06Z
   version applies, which replaces its fix of 07:30Z. At 16:39Z it passed the 15:07Z version and sent
-  N1 to N7, which this version applies.
-  **This version: checked by the desk after this hash list was made.** The verdict is
-  `desk/DESK_PASS_hc9_repo_final_*.md`, added at push with its receipts and not listed in
-  `SHA256SUMS.txt`.
+  N1 to N7, which the 16:51Z version applies. It passed that version at 18:16Z; the verdict is
+  `desk/DESK_PASS_hc9_repo_final_2026-12-09_1816Z.md`, added at push with its receipts and not listed in
+  `SHA256SUMS.txt`. At 06:21Z on 10 Dec it settled priority from Kruh's April 1991 column and sent the
+  points this version applies.
+  **This version: checked by the desk after its hash list, `SHA256SUMS_2026-12-10_2111Z.txt`, was made.** The
+  verdict is added at push with its receipts and is not listed.
 - **What J. did:** ruled the target and that it reports on his own GitHub (not Dan's ledger, ruling of
   00:48Z); carried the files to the desk; obtained the lock; ruled on 9 Dec at 03:34:58Z that the second
   maker session applies the desk's fixes and that the chain takes no new entries; carried here the
   desk's messages of 07:30Z and 07:37Z and three related articles (not in this repo), then the desk's
-  message and bundle of 16:39Z.
+  message and bundle of 16:39Z. On 10 Dec he pulled Kruh's 1990–91 columns for the desk, which settled
+  priority, and ruled by box to keep this repo with a correction, to cite and count Kruh's printed text
+  rather than print it, and to have the 1989-sheet check made as a dated check.
 
 Credit: **Jacob Houtrouw (writing as Jake Tschakka).** Model-drafted (amber); the rulings are J.'s.
 
@@ -42,12 +51,17 @@ Credit: **Jacob Houtrouw (writing as Jake Tschakka).** Model-drafted (amber); th
 
 ## Read this first — weaknesses
 
-1. Greenough 1997 (Cryptologia 21(4), 353–367) does not solve the 1990 challenge. Its worked example is
-   its own: 984 characters from Lewis 1990, enciphered with example settings. It does not cite the 1990
-   challenge. The 1990 article promised the solution in a future issue. No such item appears by title in
-   Cryptologia 14(3) to 17(4). No published solution of the second message is known to us. Not yet
-   checked: the untitled columns of 1990–91. Two page runs carry no listed item in the publisher's
-   contents: 15(4), pp. 335–340, and 16(1), after p. 88.
+1. **Not a first solution.** Kruh's column "Reviews and Things Cryptologic", *Cryptologia* 15(2), April
+   1991, pp. 167–176 (DOI 10.1080/0161-119191865830), reports under "Update on two 1990 challenges"
+   (pp. 175–176) that Matthew Francey of Mississauga, Ontario, sent the only solution received, and
+   prints message 2's plain text on p. 176. By Kruh's account, Francey found that the challenge messages
+   were enciphered with the alphabet sheet shown in Deavours & Kruh 1989 (13(3), 251–265). Greenough 1997
+   (Cryptologia 21(4), 353–367) does not solve the 1990 challenge. Its worked example is its own: 984
+   characters from Lewis 1990, enciphered with example settings. It does not cite the 1990 challenge. The
+   1990 article promised the solution in a future issue; no such item appears by title in Cryptologia
+   14(3) to 17(4), and the answer came in Kruh's column instead. Two page runs carry no listed item in the
+   publisher's contents, 15(4), pp. 335–340, and 16(1), after p. 88. They are still unread, and they no
+   longer bear on priority. See `CORRECTION3_2026-12-10.md`.
 2. **The seal-before-run ordering is attested only inside the workspace.** The prereg
    (`plan/PLAN_hc9_v3M_2026-12-08.md`) was SHA-256'd and chained before `solve/solve_real.py` ran, and
    the chain (`prov/CHAIN_hc9.jsonl`) records that order — but **nothing outside the workspace fixed the
@@ -55,7 +69,11 @@ Credit: **Jacob Houtrouw (writing as Jake Tschakka).** Model-drafted (amber); th
    after the run began. Everything earlier is self-attestation.
 3. **Message 2 is not fully machine-certain.** 149 of its 216 letters fall in alphabet cells the
    known-plaintext of message 1 fixes (the note's 69%); the remaining 67 are reconstruction from context.
-   See `results/MSG2_filled_v3.json`.
+   See `results/MSG2_filled_v3.json`. Kruh's printed text (1991) now checks them: all 149 machine-read
+   letters agree, and 24 of the 67 context fills do. So 43 letters of that file are wrong. The file stays
+   as sealed (`CORRECTION3_2026-12-10.md` §2). A dated check, made after the answer was known, fills every
+   cell from the sheet printed in Deavours & Kruh 1989 (its Figure 5). Message 2 then decrypts by machine
+   to Kruh's text, 216 of 216 (`checks/`).
 4. **The run binaries are package 4, not the package-5 pair in `solve/`.** The run used package 4
    (`kp.c 8e3137e7…`, `kp.so 115b80fb…`, as RESULTS records); `solve/` carries package 5, which added
    `msg2_brute_known` **after** the run. The sealed package-4 binaries are in `desk/sealed_pkg4/`.
@@ -90,19 +108,25 @@ scorer/    quad.bin  (English quadgram model, sha256 66ac997e…; the same score
 source/    msg1_plain.txt, msg1_cipher.txt, msg2_cipher.txt (transcribed from the article, which is
            not here: see "Not in this repo")
 prov/      CHAIN_hc9.jsonl (35 entries, head bd365207…), chain.py, FETCHLOG, profile.json
+checks/    the 10 Dec checks against Kruh 1991 and the 1989 sheet: note, scripts, outputs (counts and
+           hashes only; the journals' letters are not here)
 packages/  PACKAGE4_MANIFEST.md, PACKAGE5_MANIFEST.md
 desk/      Gegenstand's filled slot: lock verdict, desk decoder, rerun, sealed_pkg4/ (the run's binaries),
            package hash-lists, DigiCert/Sectigo receipts, OTS on the lock list, README_DESK_SLOT_FILLED_v2,
            and DESK_CORRECTION_pass_0137Z_and_slot_2026-12-09_0334Z.md (the desk's correction of its pass)
-CORRECTION_2026-12-09.md, CORRECTION2_2026-12-09.md
-SHA256SUMS.txt
+CORRECTION_2026-12-09.md, CORRECTION2_2026-12-09.md, CORRECTION3_2026-12-10.md
+SHA256SUMS.txt                   (the list the desk passed on 9 Dec, kept as it was)
+SHA256SUMS_2026-12-10_2111Z.txt  (this version's list)
 .gitattributes  (* -text)
 ```
 
 ## Verify
 ```
-sha256sum -c SHA256SUMS.txt          # file integrity for this repo as shipped
+sha256sum -c SHA256SUMS_2026-12-10_2111Z.txt   # file integrity for this version
 ```
+
+`SHA256SUMS.txt` is the list the desk passed on 9 Dec. It is kept as it was, so it now fails on
+`README.md`, which changed on 10 Dec; every other file it lists still matches.
 
 The repo's `.gitattributes` stops git from rewriting line endings on checkout, so the list verifies on
 any system.
@@ -120,7 +144,7 @@ block explorer's root for block 979,355.
 **The sealed run reproduces, byte for byte (desk-confirmed, 9 Dec).** To rerun it:
 
 1. **Work in a copy of the repo.** Steps 2 to 4 change files, so the copy will no longer match
-   `SHA256SUMS.txt`.
+   `SHA256SUMS_2026-12-10_2111Z.txt`.
 2. **Put package 4's solver into `solve/`.** `solve/` holds package 5's pair (`kp.c 5d8dea8c…`,
    `kp.so 772fc9e9…`), and `kp_core.py` loads `kp.so` from its own folder, so as shipped a rerun would
    load package 5's binary. Copy `desk/sealed_pkg4/kp.so` and `desk/sealed_pkg4/kp.c` over them.
@@ -151,7 +175,10 @@ ends with package 5: the two corrections and this repo's deliveries have no entr
 9 Dec, 03:34:58Z.
 
 ## Not in this repo, and why
-- **The articles read for this version's fix.** Deavours & Kruh 1989 (*Cryptologia* 13(3), 251–265) and
+- **Kruh's columns of 1990–91,** read for the 10 Dec correction, are publisher's files and are not
+  here. Message 2's plain text, as Kruh printed it, is not reproduced either: the correction cites it and
+  gives counts.
+- **The articles read for the 15:06Z version's fix.** Deavours & Kruh 1989 (*Cryptologia* 13(3), 251–265) and
   Greenough 1997 are publisher's files, like the 1990 article below. None of them is here, as the desk
   asked at 07:37Z.
 - **The challenge article.** `source/deavours1990_challenge.pdf` was the publisher's file of Deavours &
@@ -165,6 +192,24 @@ ends with package 5: the two corrections and this repo's deliveries have no entr
   pass of the maker chat. Its content is folded into `CORRECTION2_2026-12-09.md`, which names the drop.
 
 ## What changed in this version
+Against the 16:51Z version as uploaded on 10 Dec (`main` at `56e260a6`), by the desk's points of 06:21Z
+on 10 Dec:
+- **New file:** `CORRECTION3_2026-12-10.md`. Not a first solution (Francey, reported by Kruh in April
+  1991); message 2 against Kruh's printed text, counts only; the sealed forecast resolved.
+- **Weakness 1:** the priority facts. Kruh's columns are named, and the two unread page runs no longer
+  bear on priority.
+- **The title:** "message 2 read" becomes "message 2 read in part", by J.'s ruling of 10 Dec.
+- **The summary under the title and the "Priority / lane" section:** not a first solution, with the
+  citation.
+- **Weakness 3:** the counts against Kruh's text, and the dated check of the 1989 sheet.
+- **New folder** `checks/`: the dated check of the 1989 sheet (J.'s ruling) and the count check behind
+  the correction, with their scripts and outputs.
+- **A new hash list,** `SHA256SUMS_2026-12-10_2111Z.txt`, for this version. `SHA256SUMS.txt` stays as passed
+  on 9 Dec; Layout and Verify say which is which.
+- **Also:** the provenance lines for this version, and Kruh's columns under "Not in this repo".
+- **Unchanged:** every sealed file, the chain, both earlier corrections, and everything in `desk/`.
+
+### The 16:51Z version's changes
 Against the 15:07:28Z version, by the desk's N1 to N7 of 16:39Z:
 - **N1.** The title and the summary under it, in the desk's words. The summary's sentence ran over two
   lines (3 and 4), and both were replaced. No "solved" stays in this README as a claim about message 2.
@@ -207,5 +252,9 @@ Against the 02:21:49Z version, by the desk's fixes as J. ruled them on 9 Dec at 
 - **Unchanged:** every sealed file, the chain, and everything else in `desk/`.
 
 ## Priority / lane
-Named-lane or Tschakka, never under a mask. Greenough 1997 has been read: it does not cover these
-messages (weakness 1). Before any "first solution" claim, check the untitled columns of 1990–91.
+Named-lane or Tschakka, never under a mask. **Not a first solution.** Matthew Francey's solution was
+reported, and message 2's plain text printed, by Kruh in *Cryptologia* 15(2), April 1991, pp. 175–176
+(weakness 1). What this repo adds is a sealed, reproducible recovery of the machine from message 1's
+known plain text, without the 1989 alphabet sheet: the run's recorded inputs are the three message files
+(`results/RESULTS_hc9_real_v3.json`, field `inputs`). Kruh's printed text confirms all 149 of its
+machine-read letters of message 2. Greenough 1997 has been read: it does not cover these messages.
