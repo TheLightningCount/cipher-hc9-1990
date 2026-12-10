@@ -1,0 +1,181 @@
+{
+ "schema_version": 1,
+ "target": "hc9_1990",
+ "title": "Deavours and Kruh's Swedish HC-9 ciphering machine challenge (Cryptologia 14(2), April 1990): challenge text not yet held; plan v1-M with forecasts sealed before acquisition",
+ "documents": [
+  {
+   "id": "hc9-1990-challenge",
+   "read": "not read",
+   "shelfmark": "Printed challenge: C. A. Deavours and L. Kruh, 'The Swedish HC-9 Ciphering Machine Challenge', Cryptologia 14(2), April 1990, pp. 139-144, DOI 10.1080/0161-119091864841. No archival original; not held by this chat (paywalled).",
+   "date": "April 1990 (publication)",
+   "year": 1990,
+   "country": "unknown",
+   "language": "unknown",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 0,
+    "unit": "letters"
+   },
+   "transcription": {
+    "by": "published",
+    "image_quality": "no images"
+   },
+   "notes": "Not held. cleartext_in_document, plaintext.location and length are placeholders forced by the schema's types (no 'unknown' value is allowed there): length.tokens = 0 means 'not measured', not an empty text. To be measured with docs/_check_profile.py --measure once the desk supplies the text."
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Transvertex HC-9 (AB Transvertex, Stockholm; Swedish service KRYAPP 301), as described by Crypto Museum: five cipher wheels of 29, 31, 33, 34 and 35 positions stepping once per letter, pins replaced by a removable punched card, pairs of wheel bits XORed to a 4-bit value that turns a drum of 16 reciprocal alphabets; period 35,303,730; key = alphabet sheet, punched card, five starting positions. The challenge's own conditions (alphabets given or not, number and length of messages, any crib) are not yet seen.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "notes": "distinct_symbols, diacritics, homophones, nomenclator and nulls are filled from the machine's description, not from the challenge text, which is not held; the schema allows no 'unknown' for them. 26 assumes the machine's Latin alphabet (reciprocal alphabets need an even count; a Swedish 29-letter variant is not excluded). Nulls are not seen, not ruled out. To be checked when the text is held."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "Not found as of 2 Dec 2026 in Cryptologia titles to 2024, Lasry's published work, Tomokiyo's Cryptiana, or the cyphersolver catalogue and (by search index) its issues. Greenough 1997 ('a known-plaintext approach', Cryptologia 21(4)) is quarantined unread by this chat; the desk's full check of the article, Greenough 1997 and later volumes is pending (plan v1-M, section 5). 'no' here means 'none found yet', not 'none exists'."
+  },
+  "inputs": [],
+  "attack": "none",
+  "human_role": "Jacob Houtrouw (J.): direction and rulings; the desk's role (acquiring the paywalled texts, holding the quarantined ones, hashing them into the chain) is assigned by J. Model: target selection, prior-art search, plan v1-M and its forecasts.",
+  "models": [
+   "Claude Opus 5.5 (Anthropic), claude-opus-5-5, in the Cipher project chat (session 01L2nBPHu7qGNBQ33MUiJDP1); earlier turns of the same chat ran claude-fable-5-2 and claude-opus-4-8"
+  ],
+  "first_date": "2026-12-02",
+  "last_date": "2026-12-02"
+ },
+ "solution": [
+  {
+   "date": "2026-12-02",
+   "kind": "literature search",
+   "what": "Target sweep outside the archive sweeps and the AI-mined lists: Cryptologia table of contents, Schmeh, Pelling, Futility Closet, cyphersolver catalogue (files) and issues (search index). Eliminated Koehler (solved Sept 2026), Gaines (solved 2026, cyphersolver #1062), Yardley's two (largely read 2019), Kipling (no fixed text), Golden Key 1983 (50 letters). Chose HC-9.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "literature search",
+   "what": "Prior-art check for HC-9: no solution title in Cryptologia to 2024; Lasry no HC-9 work found; Tomokiyo no hit; cyphersolver no entry. Greenough 1997 title seen only, content quarantined.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "prediction",
+   "what": "Plan v1-M written and hashed into the chain with its forecasts, before any text of the challenge was acquired or seen (plan section 11).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "access",
+   "what": "Challenge text sought from sources this chat can lawfully reach: Taylor & Francis, ResearchGate and intelligenia.org refused (client_error); cryptomuseum.com refused to the shell (proxy 403); Crypto Museum, ciphermachines.com and jproc.ca hold no challenge text. Logged with times and hashes in prov/FETCHLOG_hc9_v2.jsonl. The 1990 text remains paywalled and unheld.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "control",
+   "technique": [
+    "other"
+   ],
+   "what": "HC-9 simulator (solve/hc9sim.py) written to N. Tsakonas's conventions (github.com/ntsakonas/HC-9-Cipher-Machine-Simulator @ e58911d4, files hashed); gate reproduces that repository's published test vector exactly (39 of 39 letters, both directions).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "C core (solve/hc9_sa.c, gcc 13.3.0): annealing over the 162 card bits with alphabets known; stage 1 card by pooled index of coincidence and stage 2 alphabets by quadgrams with alphabets unknown. Gate: reproduces the test vector and agrees with the simulator on 20 random planted texts.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "control",
+   "technique": [
+    "simulated annealing"
+   ],
+   "what": "Pre-seal smoke test, planted held-out English (offsets < 100,000), alphabets known: 600 and 300 letters both recovered whole in under a second each. Disclosed in rehearsal plan v2-M section 4.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "statistical test"
+   ],
+   "what": "Pre-seal calibration, alphabets unknown, two-stage attack at 1,000 and 2,000 letters: stage 1 line agreement 0.123 and 0.076 (chance level), decrypt accuracy 0.080 and 0.063.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "statistics",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Diagnostic of stage 1: at 1,000 letters the found card outscores the true card (overfitting; not identifiable); at 2,000 the true card scores far higher than the found (identifiable; search failure, no gradient through the XOR combiner).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "prediction",
+   "what": "Rehearsal plan v2-M sealed with twelve forecasts (power by length with alphabets known; the unknown-alphabet arm), delivered to J. as package 2 before the run.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Sealed rehearsal v1 (plan v2-M), planted held-out English at offsets >= 200,000. Alphabets known: recovered 0/10 at 50, 75, 100 and 150 letters, 2/10 at 200, 10/10 at 300 (all-or-nothing). Alphabets unknown (two-stage): card and all 16 alphabets read exactly in 3 of 4 texts (1/2 at 2,000, 2/2 at 4,000). Forecasts: 4 hits, 8 misses, mean Brier 0.50. Results RESULTS_rehearsal_v1.json sha256 3f34c7f9c68a147a99e4ee7ee2a498b03a1a54f7e270a29ece25168a1f62df06.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "contribution": [
+   "none"
+  ],
+  "verification": [
+   "none"
+  ],
+  "gaps": [
+   {
+    "item": "the 1990 challenge text (and the 1989 machine paper) are not held",
+    "blocker": "not-attempted",
+    "detail": "paywalled; no free copy found in the logged fetches. With it: alphabets known needs ~300 letters; alphabets unknown needs ~2,000+ (rehearsal v1)."
+   },
+   {
+    "item": "line-numbering convention open (29/31 pair weight 1 in Tsakonas, 8 in Jerry Proc)",
+    "blocker": "not-attempted",
+    "detail": "matters only if the challenge prints the alphabets; settled by the 1989/1990 papers"
+   }
+  ]
+ }
+}
