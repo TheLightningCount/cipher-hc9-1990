@@ -1,0 +1,8 @@
+# run of hc9_sheet1989_check_mobile_v1.py (sha256 b1e2a2cabe4a24821505e0a8975bc0c4a2358242f3a3147630104b1ad4dfa8a5)
+# start 2026-12-10T08:08:53.220Z; python 3.13.18; inputs: RESULTS_hc9_real_v3.json 303affd278dae8bd..., source/ msg files as in the repo, sheet transcriptions (by eye; not in any package) fig5 4bf522d606fbf532... fig11 0ec3f6a76a07bd17..., Kruh 1991 p. 176 OCR (tesseract 5.3.4; not in any package) a489a4563d455b8e...
+known cells in the sealed result: 258
+Figure 5: transcription sha256 b312d0b1b0d3e1c781b7fb2a2a9f0061dafb40f6230d925c9a0c9dcafb3032e1
+  drum lines whose known cells all match one sheet row: 0 of 16; lines matching no row: 16; best-row agreement on known cells: 52 of 258
+Figure 11: transcription sha256 660f52b177f07892456893caf8c552dd96b86b7ed51a6a2901c482d8c9412c54
+  drum lines whose known cells all match one sheet row: 0 of 16; lines matching no row: 16; best-row agreement on known cells: 48 of 258
+# end 2026-12-10T08:08:53Z

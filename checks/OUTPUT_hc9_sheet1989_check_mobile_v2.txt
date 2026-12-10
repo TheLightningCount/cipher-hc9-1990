@@ -1,0 +1,14 @@
+# run of hc9_sheet1989_check_mobile_v2.py (sha256 256baf30a38bfeb7b7fa24eea6a76e829e3fc42567fc6b1121ffff0ba41fce37)
+# start 2026-12-10T08:08:53.340Z; python 3.13.18; inputs: RESULTS_hc9_real_v3.json 303affd278dae8bd..., source/ msg files as in the repo, sheet transcriptions (by eye; not in any package) fig5 4bf522d606fbf532... fig11 0ec3f6a76a07bd17..., Kruh 1991 p. 176 OCR (tesseract 5.3.4; not in any package) a489a4563d455b8e...
+known cells in the sealed result: 258
+Figure 5: transcription sha256 b312d0b1b0d3e1c781b7fb2a2a9f0061dafb40f6230d925c9a0c9dcafb3032e1
+  drum lines whose known cells all match one sheet row: 16 of 16; lines matching no row: 0; best-row agreement on known cells: 258 of 258
+  line -> sheet row: [5, 13, 1, 9, 7, 15, 3, 11, 6, 14, 2, 10, 8, 0, 4, 12] | a permutation: True | row = 15 - line: False | row = line: False
+Figure 11: transcription sha256 660f52b177f07892456893caf8c552dd96b86b7ed51a6a2901c482d8c9412c54
+  drum lines whose known cells all match one sheet row: 0 of 16; lines matching no row: 16; best-row agreement on known cells: 50 of 258
+with Figure 5 filling every cell: message 1 re-enciphers 234 of 234
+message 2 at TRELA: agrees with the sealed decrypt at its 149 known-cell letters: 149
+message 2 decrypted in full by machine: 216 letters; agree with Kruh 1991 p. 176: 216 of 216
+sha256 of the full machine decrypt: 40056a23b266caf1cac09fb00af3a3ad63d42bb0cc4053cd98de2bee752f06e0
+sha256 of Kruh's printed letters:    40056a23b266caf1cac09fb00af3a3ad63d42bb0cc4053cd98de2bee752f06e0
+# end 2026-12-10T08:08:53Z

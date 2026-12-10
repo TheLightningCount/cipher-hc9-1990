@@ -1,0 +1,9 @@
+# run of hc9_msg2_vs_kruh1991_mobile_v1.py (sha256 1d6ff947cff62bd41370b58131a0433a7269a954dd0ccfe34d43b9266ca3c2de)
+# start 2026-12-10T08:09:18Z; inputs: results/MSG2_filled_v3.json e96a09be911000c3...; Kruh 1991 p. 176 OCR (tesseract 5.3.4, 300 dpi; checked by eye against the page image; not in any package) a489a4563d455b8e...
+printed letters: 216 | repo letters: 216 | repo start: TRELA
+sha256 of the printed letters as OCR'd (to match the desk's, without the text): 40056a23b266caf1cac09fb00af3a3ad63d42bb0cc4053cd98de2bee752f06e0
+machine-read: 149 agree: 149
+filled from sense: 67 agree: 24
+all: 173 of 216
+best offset in -5..5: 0
+# end 2026-12-10T08:09:18Z
